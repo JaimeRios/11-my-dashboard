@@ -1,8 +1,22 @@
-import { Component } from '@angular/core';
+import { NgClass } from '@angular/common';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-heavy-loaders-fast',
-  imports: [],
-  template: `<h1>Hola Mundo</h1>`
+  imports: [NgClass],
+  template: `
+  <section [ngClass]="['w-full', cssClass()]" >
+    <ng-content >
+
+    </ng-content>
+  </section>
+  `
 })
-export class HeavyLoadersFast {}
+export class HeavyLoadersFast {
+
+  cssClass = input.required<string>();
+
+  constructor(){
+    console.log('HeavyLoader Fast Creado')
+  }
+}
