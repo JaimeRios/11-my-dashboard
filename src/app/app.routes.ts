@@ -35,9 +35,14 @@ export const routes: Routes = [
         loadComponent: ()=> import('./dashboard/pages/users/users').then(m=> m.Users),
       },
       {
-        path: 'view-transition',
-        title:'View Transition',
-        loadComponent: ()=> import('./dashboard/pages/view-transition/view-transition').then(m=> m.ViewTransition),
+        path: 'view-transition-1',
+        title:'View Transition 1',
+        loadComponent: ()=> import('./dashboard/pages/view-transition/view-transition1').then(m=> m.ViewTransition),
+      },
+      {
+        path: 'view-transition-2',
+        title:'View Transition 2',
+        loadComponent: ()=> import('./dashboard/pages/view-transition/view-transition2').then(m=> m.ViewTransition),
       },
       {
         path: '',
